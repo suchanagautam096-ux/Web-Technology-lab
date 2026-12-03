@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <title>media query Demo</title>
+    <meta name="viewport" content="width=device_width initial-scale=1.0" />
+    <style>
+      #submit_btn {
+        background-color: brown;
+        color: blue;
+      }
+      @media (max-width: 780px) {
+        #submit_btn {
+          background-color: red;
+          color: blue;
+          padding: 20px;
+        }
+        #title {
+          font-size: 30px;
+          font-weight: bold;
+          color: #2e0d53;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <input type="button" name="submit_btn" id="submit_btn" value="click here" />
+    <span id="title"> hello this is html css. </span>
+  </body>
+</html>
